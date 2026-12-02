@@ -1,0 +1,9 @@
+[
+  "tests/test_api.py::test_catalog_search",
+  "tests/test_api.py::test_currencies_matches_fixture",
+  "tests/test_api.py::test_currency_conversion_matches_fixture",
+  "tests/test_api.py::test_health",
+  "tests/test_api.py::test_items_bulk_filters_requested_ids_and_preserves_404",
+  "tests/test_api.py::test_search_keeps_recorded_contract",
+  "tests/test_api.py::test_unknown_conversion_returns_404"
+]

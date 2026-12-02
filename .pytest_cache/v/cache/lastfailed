@@ -1,0 +1,4 @@
+{
+  "tests/test_api.py::test_search_keeps_recorded_contract": true,
+  "tests/test_api.py::test_items_bulk_filters_requested_ids_and_preserves_404": true
+}
